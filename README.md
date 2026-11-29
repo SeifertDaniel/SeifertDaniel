@@ -15,7 +15,7 @@
 - [d3datadevelopment/Importer](https://github.com/d3datadevelopment/Importer) -  (2 months ago)
 - [FriendsOfOxid/security-advisories-core](https://github.com/FriendsOfOxid/security-advisories-core) -  (2 months ago)
 - [d3datadevelopment/CI-Actions](https://github.com/d3datadevelopment/CI-Actions) -  (4 months ago)
-- [d3datadevelopment/ModCfg](https://github.com/d3datadevelopment/ModCfg) - D³ Module Connector for OXID eShop (5 months ago)
+- [d3datadevelopment/Ordermanager](https://github.com/d3datadevelopment/Ordermanager) -  (5 months ago)
 
 #### 🌱 My latest projects
 
